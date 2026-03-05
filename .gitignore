@@ -1,0 +1,6 @@
+users/*/secret.yaml
+users/*/info.env
+config.env
+infra.env
+*.log
+.DS_Store

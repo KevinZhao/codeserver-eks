@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: codeserver
+  labels:
+    kubernetes.io/metadata.name: codeserver
+    app.kubernetes.io/component: development
